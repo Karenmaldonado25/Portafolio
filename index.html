@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-arg">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portafolio</title>
+        <link rel="stylesheet" href="./styles/style.css"> <!--hoja de estilo para css-->                                      
+    </head>
+    <body>
+        <header class="header"> <!--encabezado-->
+            <nav class="header__menu">
+                <a class="header__menu__link" href="index.html">Home</a> <!--para crear enlaces (ancla)-->
+                <a class="header__menu__link" href="about.html">Sobre mi</a>
+            </nav>
+
+        </header>
+        <main class="presentacion"> <!--el atributo class sirve para identificar uno o varios elementos con un mismo nombre, de manera que después puedas darles estilos con CSS o manipularlos con JavaScript.-->
+            <section class="presentacion__contenido">
+               <h1 class="presentacion__contenido__titulo"> <!--el h1 se utiliza una sola vez-->
+                    Eleve tu negocio digital a otro nivel 
+                    <strong class="titulo-destaque">con un Front-end de calidad!
+                    </strong></h1>
+                    <P class="presentacion__contenido__texto">
+                       ¡Hola! Soy Ana García, desarrolladora Front-end 
+                       con especialización en React, HTML y CSS. Ayudo a pequeños negocios y 
+                       diseñadores a llevar a cabo buenas ideas. ¿Hablamos?
+                    </P>
+                    <div class="presentacion__enlaces"> 
+                       <h2 class="presentacion__enlaces__subtitulo">Accede a mis redes:</h2>
+                       <a class="presentacion__enlaces__link" href="https://www.github.com">
+                         <img src=./assets/github.png> 
+                         Github
+                       </a>
+                       <a class="presentacion__enlaces__link" href="https://www.linkedin.com/in/">
+                         <img src=./assets/linkedin.png>
+                         Linkedin
+                       </a>
+                       <a class="presentacion__enlaces__link" href="https://www.twitch.tv/">
+                         <img src=./assets/twitch.png>
+                         Twitch
+                       </a>
+                    </div> 
+            </section>
+                <img class="presentacion__imagen" src="./assets/Imagem.png" alt="Imagen de Ana García trabajando">
+            </section> <!--se usa para agrupar contenido relacionado en un bloque con sentido semántico.  indica que el contenido es una sección temática dentro de la página.-->
+        </main>
+        <footer class="footer"> <!--pie de página-->
+            <p>Desarrollado por Alura Latam</p>
+        </footer>
+    </body>
+</html>
+<!--main: se usa para envolver el contenido principal de una página web. Solo debe haber un <main> por página.
+
+Contiene lo que es central o único en la página, excluyendo elementos repetitivos como cabeceras (<header>), menús (<nav>), barras laterales (<aside>) o pies de página (<footer>).
+
+Mejora la accesibilidad, porque los lectores de pantalla pueden saltar directamente al <main>.-->

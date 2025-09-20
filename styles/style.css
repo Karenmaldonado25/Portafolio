@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{ /*declarar variables*/
+    --color-primario: #000000; 
+    --color-secundario: #f6f6f6; 
+    --color-terciario: #22d4fd; 
+    --color-hover: #272727; 
+
+    --fuente-montserrat: "Montserrat", sans-serif;
+    --fuente-krona: "Krona One", sans-serif;
+}
+
+*{
+    padding: 0; /*espacio interno que se crea dentro de un elemento, separando su contenido de su borde*/
+    margin: 0;
+}
+
+body{
+    background-color: var(--color-primario); /*aplicar las variables*/
+    color: var(--color-secundario);
+    box-sizing: border-box; /*Le estás diciendo al navegador que el width y height que le des al elemento incluyan también el padding y el border.
+     Eso significa que el tamaño total de la caja no crece más allá de lo que definiste.*/
+    /*box sizing (efine cómo se calculan las dimensiones de un elemento (ancho y alto), teniendo en cuenta el contenido, el padding y el borde)*/
+} /*height: 100vh; altura del elemento*/
+
+.header{
+    padding: 2% 0% 0% 15%
+}
+
+.header__menu{
+    display: flex;
+    gap: 80px;
+}
+
+.header__menu__link{
+    font-family: var(--fuente-montserrat);  
+    font-size: 1.5rem; /*medida rem relatividad.1rem = 16px, 2rem = 32px, 0.5rem = 8px */
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+.presentacion{
+    padding: 4% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:82px;
+}
+
+.presentacion__contenido{
+    width: 50%; /*define el ancho de un elemento*/
+    display: flex; /* se usa para activar el flexbox (un modelo de diseño que facilita organizar y alinear elementos dentro de un contenedor.)*/
+    flex-direction: column;
+    gap: 40px;
+}
+
+.presentacion__contenido__titulo{
+    font-size: 2.25rem;
+    font-family: var(--fuente-krona);
+}
+
+.titulo-destaque{
+    color: var(--color-terciario);
+}
+
+.presentacion__contenido__texto{
+    font-size: 1.5rem; /*es el tamaño de la fuente, es decir el tipo de letra*/
+    font-family: var(--fuente-montserrat); 
+}
+
+.presentacion__enlaces{
+    display: flex;
+    justify-content: space-between; 
+    flex-direction: column;  /*direcciona el contenido en columna*/
+    align-items: center;  /*alinea los botones en el centro*/
+    gap: 32px;           /*crea espacios iguales */
+}
+
+.presentacion__enlaces__subtitulo{
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400; /*es el grosor de la letra*/
+}
+
+.presentacion__enlaces__link{
+    width: 50%;
+    text-align: center;
+    border-radius: 8px; /*es el radio del borde*/
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 21.5px 0;
+    text-decoration: none; /*cuando no queremos que tenga decoracion el texto como las lineas de los enlaces*/
+    color: var(--color-secundario);
+    font-family: var(--fuente-montserrat);
+    border: 2px solid var(--color-terciario);
+    display: flex;
+    justify-content: center; /*para alinear los elementos hijos a lo largo del eje principal del contenedor. Es decir, controla cómo se distribuyen los elementos dentro del contenedor horizontalmente*/
+    gap: 10px; 
+}
+
+.presentacion__enlaces__link:hover{ /*esto es para que cuando pasemos el cursor se ilumine o cambie de color*/
+    cursor: pointer;
+    background-color: var(--color-hover);
+}
+
+.presentacion__imagen{
+    width: 50%;
+}
+
+.footer{ /*es la parte inferior de la pantalla, el pie de página*/
+    background-color: var(--color-terciario);
+    padding: 24px;
+    color: var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+@media (max-width: 1200px ) { /*media queries, (responsividad) define el comportamiento del proyecto en todos los dispositivos, para que se vea*/
+    .header{
+        padding: 10%;
+    }
+    
+    .header__menu{
+        justify-content: center;
+    }
+
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .presentacion__contenido{
+        width: auto; /*responde al elemento padre, para que esté todo alineado*/
+    }
+}
+
